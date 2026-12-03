@@ -58,13 +58,3 @@ python src/main.py
 | manager  | manager | каталог, заказы                     |
 | client1  | user    | каталог, оформление заказа          |
 | client2  | user    | каталог, оформление заказа          |
-
-## Скриншоты
-
-Положите снимки в `docs/screenshots/` и обновите ссылки:
-
-![Вход](docs/screenshots/login.png)
-![Каталог](docs/screenshots/catalog.png)
-![Карточка товара](docs/screenshots/product.png)
-![Корзина](docs/screenshots/cart.png)
-![Заказы (админ)](docs/screenshots/orders.png)
